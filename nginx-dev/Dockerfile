@@ -6,7 +6,7 @@
 #
 #
 
-FROM openizr/nginx:5.0.2@sha256:7a5d6bd3021b1a4c63c826d0c58196341f2b40b8aed76907bb8051a0b3eae16d
+FROM openizr/nginx:5.0.3@sha256:a35b03770dc6c9a88d446ccc6cdf5f52b7ea7da2b8fa4eaaf23bb929483e3338
 
 ENV HSTS=""
 ENV MAX_BODY_SIZE=64m

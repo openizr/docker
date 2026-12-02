@@ -1,3 +1,15 @@
+## nginx:5.0.3 (2026-12-02)
+
+### Improvements
+- Upgrade `nginx` version to `1.31.10`
+
+
+## nginx:5.0.3-dev (2026-12-02)
+
+### Improvements
+- Upgrade `nginx` version to `1.31.10`
+
+
 ## nginx:5.0.2 (2026-11-06)
 
 ### Improvements
